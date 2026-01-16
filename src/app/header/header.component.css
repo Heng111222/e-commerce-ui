@@ -1,0 +1,176 @@
+body,
+.navbar,
+.dropdown-menu,
+.nav-link,
+.btn {
+  font-family: 'Siemreap', system-ui;
+}
+
+/* Top Navbar */
+.navbar.fixed-top {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  z-index: 1050;
+}
+
+/* ===== Top Navbar Hover Effects ===== */
+/* Logo hover */
+.navbar.fixed-top a:hover span {
+  color: #ff5500;
+  transition: color 0.25s ease;
+}
+
+.navbar.fixed-top a:hover div {
+  box-shadow: 0 6px 15px rgba(255, 85, 0, 0.35);
+  transform: translateY(-1px);
+  transition: all 0.25s ease;
+}
+
+/* Top navbar buttons */
+.navbar.fixed-top .btn {
+  border-radius: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.navbar.fixed-top .btn:hover {
+  background-color: rgba(255, 85, 0, 0.08);
+  color: #ff5500;
+}
+
+/* Icons hover */
+.navbar.fixed-top .btn:hover i {
+  color: #ff5500;
+  transform: scale(1.1);
+  transition: all 0.25s ease;
+}
+
+/* Dropdown menu items */
+.navbar.fixed-top .dropdown-menu .dropdown-item {
+  transition: all 0.25s ease;
+}
+
+.navbar.fixed-top .dropdown-menu .dropdown-item:hover {
+  background-color: #ff5500;
+  color: #fff;
+}
+
+/* Search input focus & hover */
+.search-input input {
+  transition: all 0.25s ease;
+}
+
+.search-input input:focus,
+.search-input input:hover {
+  border-color: #ff5500;
+  box-shadow: 0 0 0 0.15rem rgba(255, 85, 0, 0.25);
+}
+
+/* Search icon hover */
+.search-input i {
+  transition: color 0.25s ease;
+}
+
+.search-input:hover i {
+  color: #ff5500;
+}
+
+/* Second Navbar */
+.navbar.second-navbar {
+  position: fixed;
+  top: 55px;
+  width: 100%;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 4px 0px;
+  z-index: 1040;
+  background: #fff;
+  padding: 0.4rem 0.5rem;
+}
+
+/* ===== Second Navbar Hover Effects ===== */
+.second-navbar .nav-link {
+  position: relative;
+  color: #333;
+  padding: 0.4rem 0.6rem;
+  transition: color 0.25s ease;
+}
+
+.second-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ff5500;
+  transition: width 0.3s ease;
+}
+
+.second-navbar .nav-link:hover {
+  color: #ff5500;
+}
+
+.second-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Dropdown hover */
+.second-navbar .dropdown>.btn {
+  color: #333;
+  border-radius: 0.4rem;
+  transition: all 0.25s ease;
+}
+
+.second-navbar .dropdown>.btn:hover {
+  background-color: rgba(255, 85, 0, 0.08);
+  color: #ff5500;
+}
+
+.second-navbar .dropdown-menu .dropdown-item {
+  transition: all 0.25s ease;
+}
+
+.second-navbar .dropdown-menu .dropdown-item:hover {
+  background-color: #ff5500;
+  color: #fff;
+}
+
+/* Promo Box */
+.promo-box {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ff5500;
+  color: #ff5500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.promo-box:hover {
+  background-color: #ff5500;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 85, 0, 0.25);
+}
+
+/* Search Input */
+.search-input input {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 2rem;
+  padding-left: 1rem;
+  padding-right: 2.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-nav.flex-row {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .promo-box {
+    width: 100%;
+    justify-content: center;
+  }
+}

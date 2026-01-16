@@ -1,0 +1,190 @@
+/* Import Khmer font */
+.register-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  width: 100%;
+  padding: 15px;
+  font-family: 'Khmer OS Siemreap', system-ui;
+  margin-top: 190px;
+}
+
+.register-card {
+  width: 450px;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+}
+
+.register-card:hover {
+  /* transform: translateY(-3px); */
+  box-shadow: 0 12px 30px rgba(0, 255, 157, 0.5);
+}
+
+.register-header {
+  margin-bottom: 20px;
+}
+
+.register-icon {
+  font-size: 2.5rem;
+  color: #28a745;
+  margin: 0 auto;
+}
+
+.register-title {
+  color: #333;
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 3px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.input-group {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  position: relative;
+}
+
+.input-group:focus-within {
+  border-color: #28a745;
+  box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.1);
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border: none;
+  color: #666;
+  border-radius: 6px 0 0 6px;
+  padding: 0 12px;
+  font-size: 0.9rem;
+}
+
+.password-toggle {
+  cursor: pointer;
+  background-color: #f8f9fa;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  padding: 0 12px;
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #28a745;
+}
+
+.form-control {
+  border: none;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  border-radius: 0 6px 6px 0;
+  height: 42px;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.form-check-input {
+  border: 2px solid #e0e0e0;
+  margin-top: 0.25rem;
+  width: 16px;
+  height: 16px;
+}
+
+.form-check-input:checked {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.form-check-label {
+  color: #333;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.terms-link {
+  color: #28a745;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.terms-link:hover {
+  color: #218838;
+  text-decoration: underline;
+}
+
+.register-btn {
+  background-color: #28a745;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  height: 42px;
+  transition: background-color 0.3s ease;
+}
+
+.register-btn:hover:not(:disabled) {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.register-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.register-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.password-requirements ul li {
+  font-size: 0.8rem;
+  margin-bottom: 0.2rem;
+}
+
+.login-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.login-link:hover {
+  color: #28a745;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .register-container {
+    padding: 10px;
+  }
+
+  .register-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px 15px;
+  }
+}
+
+.spinner-border-sm {
+  width: 0.9rem;
+  height: 0.9rem;
+}

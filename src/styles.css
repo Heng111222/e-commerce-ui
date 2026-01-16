@@ -1,0 +1,8 @@
+/* SweetAlert2 Khmer Font */
+.swal2-popup,
+.swal2-title,
+.swal2-html-container,
+.swal2-confirm,
+.swal2-cancel {
+  font-family: 'Siemreap', system-ui;
+}

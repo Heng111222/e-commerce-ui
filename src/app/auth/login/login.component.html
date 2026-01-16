@@ -1,0 +1,79 @@
+<div class="login-container">
+  <div class="login-card">
+    <!-- Header -->
+    <div class="login-header text-center mb-4">
+      <div class="login-icon mb-3">
+        <i class="bi bi-person-circle" style="font-size: 3rem;"></i>
+      </div>
+      <h3 class="login-title">ចូលគណនី</h3>
+      <p class="login-subtitle">សូមបញ្ចូលព័ត៌មានគណនីរបស់អ្នក</p>
+    </div>
+
+    <!-- Error Message Placeholder -->
+    <div id="errorMessages" class="alert alert-danger mb-3" style="display: none;">
+      <ul class="mb-0 ps-4" id="errorList"></ul>
+    </div>
+
+    <!-- Form -->
+    <form id="loginForm">
+      <div class="mb-3">
+        <label class="form-label">អ៊ីមែល</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+          <input [(ngModel)]="email" id="email" type="email" class="form-control" placeholder="បញ្ចូលអ៊ីមែល" required>
+        </div>
+        <div class="text-danger mt-1" style="font-size: 0.8rem; display: none;" id="emailError">
+          <i class="bi bi-exclamation-circle-fill"></i> សូមបញ្ចូលអ៊ីមែល
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">ពាក្យសម្ងាត់</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-lock"></i></span>
+          <input [(ngModel)]="password" id="password" type="password" class="form-control" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
+        </div>
+        <div class="text-danger mt-1" style="font-size: 0.8rem; display: none;" id="passwordError">
+          <i class="bi bi-exclamation-circle-fill"></i> សូមបញ្ចូលពាក្យសម្ងាត់
+        </div>
+      </div>
+
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="rememberMe">
+        <label class="form-check-label" for="rememberMe">ចងចាំខ្ញុំ</label>
+      </div>
+
+      <button type="submit" (click)="login()" class="btn btn-primary w-100 login-btn" id="loginBtn">
+        ចូលគណនី
+      </button>
+    </form>
+
+    <!-- Footer Links -->
+    <div class="login-footer text-center mt-3">
+      <p class="mb-2">
+        <a href="#" class="forgot-password">ភ្លេចពាក្យសម្ងាត់?</a>
+      </p>
+      <p class="mb-0">
+        <a href="/register" class="register-link">
+          មិនទាន់មានគណនី? <strong>ចុះឈ្មោះថ្មី</strong>
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="login-features mt-4 d-flex justify-content-around">
+    <div class="feature-item text-center">
+      <i class="bi bi-shield-lock feature-icon"></i>
+      <div>សុវត្ថិភាពខ្ពស់</div>
+    </div>
+    <div class="feature-item text-center">
+      <i class="bi bi-lightning feature-icon"></i>
+      <div>ការភ្ជាប់រហ័ស</div>
+    </div>
+    <div class="feature-item text-center">
+      <i class="bi bi-shield-check feature-icon"></i>
+      <div>ការការពារទិន្នន័យ</div>
+    </div>
+  </div>
+</div>

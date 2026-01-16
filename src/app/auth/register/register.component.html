@@ -1,0 +1,93 @@
+<div class="register-container">
+  <div class="register-card">
+    <!-- Header -->
+    <div class="register-header text-center mb-4">
+      <div class="register-icon mb-3">
+        <i class="bi bi-person-plus" style="font-size: 3rem;"></i>
+      </div>
+      <h3 class="register-title">ចុះឈ្មោះ</h3>
+    </div>
+
+    <!-- Form -->
+    <form id="registerForm">
+      <!-- Name -->
+      <div class="mb-3">
+        <label class="form-label">ឈ្មោះ</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-person"></i></span>
+          <input id="name" type="text" class="form-control" placeholder="បញ្ចូលឈ្មោះ" required>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label class="form-label">អ៊ីមែល</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+          <input [(ngModel)]="email" id="email" type="email" class="form-control" placeholder="បញ្ចូលអ៊ីមែល" required>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <label class="form-label">ពាក្យសម្ងាត់</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-lock"></i></span>
+          <input [(ngModel)]="password" id="password" type="password" class="form-control" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
+          <span class="input-group-text password-toggle" onclick="togglePassword('password', this)">
+            <i class="bi bi-eye"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="mb-3">
+        <label class="form-label">បញ្ជាក់ពាក្យសម្ងាត់</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="bi bi-shield-lock"></i></span>
+          <input id="password_confirmation" type="password" class="form-control" placeholder="បញ្ចូលពាក្យសម្ងាត់ម្ដងទៀត" required>
+          <span class="input-group-text password-toggle" onclick="togglePassword('password_confirmation', this)">
+            <i class="bi bi-eye"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Terms -->
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="terms" required>
+        <label class="form-check-label" for="terms">
+          ខ្ញុំយល់ព្រមនឹង <a href="#" class="terms-link">លក្ខខណ្ឌនៃការប្រើប្រាស់</a>
+        </label>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" (click)="register()" class="btn btn-primary w-100 register-btn" id="registerBtn">
+        ចុះឈ្មោះ
+      </button>
+    </form>
+
+    <!-- Footer -->
+    <div class="register-footer text-center mt-3">
+      <p class="mb-0">
+        <a href="/login" class="login-link">មានគណនីរួចហើយ? <strong>ចូលគណនី</strong></a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Optional JS for password toggle -->
+<script>
+  function togglePassword(inputId, iconElement) {
+    const input = document.getElementById(inputId);
+    const icon = iconElement.querySelector('i');
+    if (input.type === 'password') {
+      input.type = 'text';
+      icon.classList.remove('bi-eye');
+      icon.classList.add('bi-eye-slash');
+    } else {
+      input.type = 'password';
+      icon.classList.remove('bi-eye-slash');
+      icon.classList.add('bi-eye');
+    }
+  }
+</script>

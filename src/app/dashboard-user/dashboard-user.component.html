@@ -1,0 +1,362 @@
+<!-- Load Siemreap font for Khmer text -->
+<link href="https://fonts.googleapis.com/css2?family=Siemreap&display=swap" rel="stylesheet">
+
+<div class="container"
+  style="margin-top: 150px; font-family: 'Siemreap', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;">
+  <div class="row">
+    <div class="dashboard-header">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="#" class="breadcrumb-link">ទំព័រ​ដើម</a></li>
+          <li><a href="#" class="breadcrumb-link">អ្នក​ប្រើ</a></li>
+          <li><span class="breadcrumb-current" aria-current="page">ផ្ទាំង​គ្រប់គ្រង</span></li>
+        </ol>
+      </nav>
+      <h1 class="dashboard-title">ផ្ទាំង​គ្រប់គ្រង</h1>
+    </div>
+
+    <div class="dashboard-stats">
+      <!-- Cart Card -->
+      <div class="stat-card">
+        <div class="stat-content">
+          <div class="stat-number">ផលិតផល ៣ ប្រភេទ</div>
+          <div class="stat-label">នៅ​ក្នុង​រទេះ​ទិញ​របស់​អ្នក</div>
+        </div>
+        <div class="stat-graph-container">
+          <svg viewBox="0 0 100 40" class="mini-graph">
+            <polyline fill="none" stroke="#f97316" stroke-width="2" points="0,30 20,20 40,25 60,15 80,22 100,18" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Wishlist Card -->
+      <div class="stat-card">
+        <div class="stat-content">
+          <div class="stat-number">ផលិតផល ១ ប្រភេទ</div>
+          <div class="stat-label">នៅ​ក្នុង​បញ្ជី​ចង់​បាន</div>
+        </div>
+        <div class="stat-graph-container">
+          <svg viewBox="0 0 100 40" class="mini-graph">
+            <polyline fill="none" stroke="#f97316" stroke-width="2" points="0,25 20,30 40,20 60,28 80,24 100,26" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Orders Card -->
+      <div class="stat-card">
+        <div class="stat-content">
+          <div class="stat-number">ផលិតផល ០ ប្រភេទ</div>
+          <div class="stat-label">អ្នក​បាន​បញ្ជា</div>
+        </div>
+        <div class="stat-graph-container">
+          <svg viewBox="0 0 100 40" class="mini-graph">
+            <polyline fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="4,2"
+              points="0,35 20,35 40,35 60,35 80,35 100,35" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6">
+        <div class="graph-section">
+          <div class="graph-header">
+            <h2 class="graph-title">សកម្មភាព​សរុប</h2>
+            <div class="graph-period">៣០ ថ្ងៃ​ចុងក្រោយ</div>
+          </div>
+          <div class="graph-container">
+            <svg viewBox="0 0 800 200" class="main-graph">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="0" y1="40" x2="800" y2="40" />
+                <line x1="0" y1="80" x2="800" y2="80" />
+                <line x1="0" y1="120" x2="800" y2="120" />
+                <line x1="0" y1="160" x2="800" y2="160" />
+              </g>
+
+              <polyline fill="none" stroke="#f97316" stroke-width="3"
+                points="0,150 80,120 160,140 240,100 320,110 400,80 480,90 560,60 640,70 720,50 800,40" />
+
+              <circle cx="0" cy="150" r="4" fill="#f97316" />
+              <circle cx="80" cy="120" r="4" fill="#f97316" />
+              <circle cx="160" cy="140" r="4" fill="#f97316" />
+              <circle cx="240" cy="100" r="4" fill="#f97316" />
+              <circle cx="320" cy="110" r="4" fill="#f97316" />
+              <circle cx="400" cy="80" r="4" fill="#f97316" />
+              <circle cx="480" cy="90" r="4" fill="#f97316" />
+              <circle cx="560" cy="60" r="4" fill="#f97316" />
+              <circle cx="640" cy="70" r="4" fill="#f97316" />
+              <circle cx="720" cy="50" r="4" fill="#f97316" />
+              <circle cx="800" cy="40" r="4" fill="#f97316" />
+
+              <text x="0" y="190" class="axis-label">មករា</text>
+              <text x="160" y="190" class="axis-label">កុម្ភៈ</text>
+              <text x="320" y="190" class="axis-label">មីនា</text>
+              <text x="480" y="190" class="axis-label">មេសា</text>
+              <text x="640" y="190" class="axis-label">ឧសភា</text>
+              <text x="780" y="190" class="axis-label">មិថុនា</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="graph-section">
+          <div class="graph-header">
+            <h2 class="graph-title">ស្ថិតិ​ការ​លក់​ប្រចាំ​ខែ</h2>
+            <div class="graph-period">មករា – មិថុនា ២០២៦</div>
+          </div>
+          <div class="graph-container">
+            <svg viewBox="0 0 800 200" class="main-graph">
+              <g stroke="#e5e7eb" stroke-width="1">
+                <line x1="0" y1="40" x2="800" y2="40" />
+                <line x1="0" y1="80" x2="800" y2="80" />
+                <line x1="0" y1="120" x2="800" y2="120" />
+                <line x1="0" y1="160" x2="800" y2="160" />
+              </g>
+
+              <rect x="40" y="130" width="40" height="50" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="120" y="110" width="40" height="70" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="200" y="140" width="40" height="40" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="280" y="90" width="40" height="90" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="360" y="100" width="40" height="80" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="440" y="70" width="40" height="110" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="520" y="80" width="40" height="100" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="600" y="50" width="40" height="130" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="680" y="60" width="40" height="120" fill="#f97316" opacity="0.7" rx="4" />
+              <rect x="760" y="40" width="40" height="140" fill="#f97316" opacity="0.7" rx="4" />
+
+              <text x="60" y="190" class="axis-label">មករា</text>
+              <text x="140" y="190" class="axis-label">កុម្ភៈ</text>
+              <text x="220" y="190" class="axis-label">មីនា</text>
+              <text x="300" y="190" class="axis-label">មេសា</text>
+              <text x="380" y="190" class="axis-label">ឧសភា</text>
+              <text x="460" y="190" class="axis-label">មិថុនា</text>
+              <text x="540" y="190" class="axis-label">កក្កដា</text>
+              <text x="620" y="190" class="axis-label">សីហា</text>
+              <text x="700" y="190" class="axis-label">កញ្ញា</text>
+              <text x="780" y="190" class="axis-label">តុលា</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  :root {
+    --primary: #f97316;
+    --primary-light: #fff7ed;
+    --text-dark: #1f2937;
+    --text-gray: #6b7280;
+    --card-bg: #ffffff;
+    --border-color: #e5e7eb;
+  }
+
+  .breadcrumb {
+    margin-bottom: 16px;
+  }
+
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-gray);
+  }
+
+  .breadcrumb li:not(:last-child)::after {
+    content: ">";
+    margin: 0 12px;
+    color: #9ca3af;
+    font-weight: bold;
+  }
+
+  .breadcrumb-link {
+    color: var(--text-gray);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    padding: 4px 0;
+  }
+
+  .breadcrumb-link:hover {
+    color: var(--primary);
+  }
+  .breadcrumb li:not(:last-child)::after {
+  content: "/";
+  margin: 0 12px;
+  color: #9ca3af;
+  font-weight: bold;
+}
+
+  .breadcrumb-current {
+    color: var(--text-dark);
+    font-weight: 600;
+    padding: 4px 0;
+  }
+
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .dashboard-title {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .stat-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    height: 140px;
+  }
+
+  .stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--primary);
+    opacity: 0.3;
+  }
+
+  .stat-content {
+    flex: 1;
+  }
+
+  .stat-number {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+
+  .stat-label {
+    font-size: 14px;
+    color: var(--text-gray);
+    font-weight: 500;
+  }
+
+  .stat-graph-container {
+    height: 40px;
+    margin-top: 8px;
+  }
+
+  .mini-graph {
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+  }
+
+  .graph-section {
+    margin-top: 40px;
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .graph-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: center;
+  }
+
+  .graph-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+  }
+
+  .graph-period {
+    font-size: 14px;
+    color: var(--text-gray);
+    background: var(--primary-light);
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+
+  .graph-container {
+    height: 200px;
+    width: 100%;
+  }
+
+  .main-graph {
+    width: 100%;
+    height: 100%;
+  }
+
+  .axis-label {
+    font-size: 12px;
+    fill: var(--text-gray);
+    font-family: 'Siemreap', system-ui, sans-serif;
+  }
+
+  @media (max-width: 768px) {
+    .breadcrumb ol {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .breadcrumb li:not(:last-child)::after {
+      display: none;
+    }
+
+    .breadcrumb li {
+      margin-bottom: 4px;
+    }
+
+    .dashboard-stats {
+      grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+      height: auto;
+      min-height: 120px;
+    }
+
+    .graph-section {
+      padding: 16px;
+    }
+
+    .graph-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .main-graph {
+      height: 160px;
+    }
+  }
+</style>

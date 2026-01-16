@@ -1,0 +1,327 @@
+<!-- Google Font Siemreap -->
+<link href="https://fonts.googleapis.com/css2?family=Siemreap&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Hanuman:wght@100..900&family=Koulen&family=Moul&family=Siemreap&display=swap"
+  rel="stylesheet">
+<div class="container" style="margin-top:160px;font-family:'Siemreap',system-ui;font-weight:600;">
+  <h5 class="mb-3">វិធីទូទាត់ប្រាក់</h5>
+  <div class="row g-4">
+
+    <!-- Payment Methods -->
+    <div class="col-md-8">
+
+      <div class="px-3 py-1 mb-3 rounded-2"
+        style="box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;">
+        <h6 class="mt-3 mb-3 fw-bold">សូមជ្រើសរើសវីធីសាស្រ្តទូទាត់ប្រាក់</h6>
+        <!-- Payment Option -->
+        <label class="payment-card d-flex align-items-center p-3 mb-3 border rounded-2">
+          <input class="form-check-input me-3" type="radio" name="payment">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" style="width:36px"
+            class="me-3">
+          <div>
+            <div>Pay with Agent by Telegram</div>
+            <small class="text-muted">ទាក់ទងភ្នាក់ងារ Telegram សម្រាប់ជំនួយទូទាត់</small>
+          </div>
+        </label>
+
+        <label class="payment-card d-flex align-items-center p-3 mb-3 border rounded-2">
+          <input class="form-check-input me-3" type="radio" name="payment">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG-Zx92YNnU6BuabALnRRwBqX_5USd3AJJw&s"
+            style="width:36px" class="me-3">
+          <div>
+            <div>Bakong KHQR</div>
+            <small class="text-muted">ទូទាត់តាម Bakong KHQR</small>
+          </div>
+        </label>
+
+        <label class="payment-card d-flex align-items-center p-3 mb-4 border rounded-2">
+          <input class="form-check-input me-3" type="radio" name="payment">
+          <img src="https://i.pinimg.com/736x/e2/33/f5/e233f5b0c5a358449398f202b03f063a.jpg" style="width:36px"
+            class="me-3">
+          <div>
+            <div>ABA PayWay</div>
+            <small class="text-muted">ទូទាត់តាម ABA PayWay</small>
+          </div>
+        </label>
+      </div>
+
+      <!-- Product Info -->
+      <div class="bg-white p-3 border rounded-2 mb-3">
+
+        <!-- Shop Name -->
+        <div class="d-flex align-items-center mb-2">
+          <i class="bi bi-shop me-2 text-primary"></i>
+          <span class="fw-semibold">ASUS Official Store</span>
+        </div>
+
+        <!-- Product -->
+        <div class="d-flex align-items-center justify-content-between">
+
+          <div class="d-flex align-items-center">
+            <img src="https://egyptlaptop.com/images/detailed/74/Asus-TUF-Gaming-A15-FA506ICB-HN005W.webp"
+              alt="ASUS ROG" class="border rounded-1 me-3" style="width:60px;height:60px;object-fit:cover;">
+
+            <div>
+              <div class="fw-semibold">ASUS ROG Strix G16</div>
+              <small class="text-muted">ចំនួន: 1</small>
+            </div>
+          </div>
+
+          <div class="fw-bold text-end">$100.00</div>
+        </div>
+
+      </div>
+
+
+      <div class="bg-white p-3 border rounded-2">
+        <div class="d-flex justify-content-between">
+          <span>សរុប</span>
+          <span class="text-primary">$100.00</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Order Summary -->
+    <div class="col-md-4">
+      <div class="bg-white border rounded-2 p-4">
+        <h6 class="mb-3">សង្ខេបការទូទាត់</h6>
+
+        <div class="d-flex justify-content-between mb-2">
+          <span>ទំនិញ (1)</span>
+          <span>$100.00</span>
+        </div>
+
+        <div class="d-flex justify-content-between fw-bold mb-3">
+          <span>សរុប</span>
+          <span>$100.00</span>
+        </div>
+
+        <button class="btn btn-primary w-100 py-2 mb-2" data-bs-toggle="modal" data-bs-target="#abaPaywayModal">
+          បង់ប្រាក់
+        </button>
+
+        <a routerLink="/cart_item" class="d-block text-center text-decoration-none text-muted">
+          បោះបង់
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+<style>
+  .payment-card {
+    cursor: pointer;
+    background: #fff;
+  }
+
+  .payment-card:hover {
+    border-color: #0d6efd;
+  }
+</style>
+<!-- Google Font Siemreap -->
+<link href="https://fonts.googleapis.com/css2?family=Siemreap&display=swap" rel="stylesheet">
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  .aba-payway-modal {
+    font-family: 'Siemreap', system-ui;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .modal-header {
+    background: #005df4;
+    color: white;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .aba-logo {
+    background: #004d40;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+  }
+
+  .khqr-banner {
+    background: #d32f2f;
+    color: white;
+    padding: 8px;
+    border-radius: 8px 8px 0 0;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .amount-text {
+    font-size: 14px;
+    margin: 0;
+    color: #333;
+  }
+
+  .amount-value {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .qr-container {
+    position: relative;
+    display: inline-block;
+    margin: 16px 0;
+  }
+
+  .qr-code {
+    width: 180px;
+    height: 180px;
+    border: 1px solid #ddd;
+    background: white;
+  }
+
+  .info-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #000;
+  }
+
+  .qr-instruction {
+    font-size: 14px;
+    margin: 8px 0 0;
+    text-align: center;
+    color: #333;
+  }
+
+  .khqr-logo {
+    width: 120px;
+    height: auto;
+    margin-top: 8px;
+  }
+
+  .how-to-pay {
+    background: #e3f2fd;
+    padding: 16px 20px;
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+  }
+
+  .how-to-pay h6 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .how-to-pay ol {
+    padding-left: 20px;
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+  }
+
+  .secure-footer {
+    background: #fafafa;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding: 8px;
+    text-align: center;
+  }
+</style>
+
+<!-- ABA PayWay Modal -->
+<div class="modal fade" id="abaPaywayModal" tabindex="-1" aria-labelledby="abaPaywayModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content aba-payway-modal">
+
+      <div>
+        <!-- Header -->
+        <div class="modal-header">
+          <div class="d-flex align-items-center">
+            <!-- <div class="aba-logo">ABA</div> -->
+            <div>
+              <h5 class="modal-title mb-0" style="font-size: 18px; font-weight: 500; font-family: 'Battambang', system-ui;">ABA PayWay</h5>
+              <small style="font-size: 12px; opacity: 0.9; font-family: 'Battambang', system-ui;">ABA PayWay">Scan to pay instantly</small>
+            </div>
+          </div>
+          <!-- <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"
+            style="color: white; opacity: 1;"></button> -->
+        </div>
+
+        <!-- Main Content -->
+        <div class="modal-body p-4">
+          <!-- KHQR Banner -->
+          <div class="khqr-banner">KHQR</div>
+
+          <!-- Amount -->
+          <div class="text-center mb-0 mt-3">
+            <p class="amount-text fw-bold mb-3">ចំនួនទឹកប្រាក់ដែលត្រូវបង់</p>
+            <h4 class="amount-value">100.00 KHR</h4>
+          </div>
+
+          <!-- Divider -->
+          <hr style="margin: 10px 0; border-top: 1px solid #242424;">
+
+          <!-- QR Code -->
+          <div class="text-center">
+            <div class="qr-container">
+              <!-- Replace with your actual QR code image -->
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://www.aba-bank.com"
+                alt="QR Code" class="qr-code">
+
+              <!-- Centered Info Icon -->
+              <div class="info-icon">
+                <i class="fas fa-info" style="font-size: 14px; color: #000;"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- QR Instruction -->
+          <div class="qr-instruction fw-bold">
+            សូមប្រើ QR នេះដើម្បីបង់ប្រាក់តាម ABA Mobile
+          </div>
+
+          <!-- KHQR Logo -->
+          <div class="text-center fw-bold mt-2">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/KHQR_Logo.png" alt="KHQR" class="khqr-logo">
+          </div>
+        </div>
+
+        <!-- How to Pay Section -->
+        <div class="how-to-pay" style="font-family: 'Battambang', system-ui;">
+          <h6><i class="fas fa-info-circle text-primary"></i> How to pay:</h6>
+          <ol>
+            <li>Open your ABA Mobile app</li>
+            <li>Tap on "Scan QR" or "KHQR"</li>
+            <li>Scan this QR code</li>
+            <li>Confirm the payment</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

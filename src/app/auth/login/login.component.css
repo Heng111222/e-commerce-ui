@@ -1,0 +1,280 @@
+/* Import Khmer font */
+.login-container {
+    width: 450px;
+    /* បន្ថយទំហំ width */
+    margin: 0 auto;
+    margin-top: -30px;
+    padding: 15px;
+    /* បន្ថយទំហំ padding */
+    font-family: 'Khmer OS Siemreap', system-ui;
+}
+
+.login-card {
+    background: white;
+    border-radius: 12px;
+    /* បន្ថយ radius */
+    padding: 25px;
+    /* បន្ថយ padding */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    /* បន្ថយ shadow */
+    border: 1px solid #e0e0e0;
+    transition: transform 5s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+    /* transform: translateY(-3px); */
+    /* បន្ថយ hover effect */
+    box-shadow: 0 12px 30px rgba(40, 167, 69, 0.5);
+}
+
+.login-header {
+    margin-bottom: 20px;
+    /* បន្ថយ margin */
+}
+
+.login-icon {
+    font-size: 2.5rem;
+    /* បន្ថយទំហំ icon */
+    color: #28a745;
+    margin: 0 auto;
+}
+
+.login-title {
+    color: #333;
+    font-weight: 700;
+    font-size: 1.3rem;
+    /* បន្ថយទំហំ font */
+    margin-bottom: 3px;
+    /* បន្ថយ margin */
+}
+
+.login-subtitle {
+    color: #666;
+    font-size: 0.8rem;
+    /* បន្ថយទំហំ font */
+    margin: 0;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+    /* បន្ថយ margin */
+    font-size: 0.9rem;
+    /* បន្ថយទំហំ font */
+}
+
+.input-group {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    /* បន្ថយ radius */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group:focus-within {
+    border-color: #28a745;
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.1);
+    /* បន្ថយ shadow */
+}
+
+.input-group-text {
+    background-color: #f8f9fa;
+    border: none;
+    color: #666;
+    border-radius: 6px 0 0 6px;
+    /* បន្ថយ radius */
+    padding: 0 12px;
+    /* បន្ថយ padding */
+    font-size: 0.9rem;
+    /* បន្ថយទំហំ font */
+}
+
+.form-control {
+    border: none;
+    padding: 10px 12px;
+    /* បន្ថយ padding */
+    font-size: 0.9rem;
+    /* បន្ថយទំហំ font */
+    border-radius: 0 6px 6px 0;
+    /* បន្ថយ radius */
+    height: 42px;
+    /* បន្ថែម height */
+}
+
+.form-control:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.form-check-input {
+    border: 2px solid #e0e0e0;
+    margin-top: 0.25rem;
+    width: 16px;
+    /* បន្ថយទំហំ width */
+    height: 16px;
+    /* បន្ថយទំហំ height */
+}
+
+.form-check-input:checked {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.form-check-label {
+    color: #333;
+    font-weight: 500;
+    font-size: 0.85rem;
+    /* បន្ថយទំហំ font */
+}
+
+.login-btn {
+    background-color: #28a745;
+    border: none;
+    padding: 10px;
+    /* បន្ថយ padding */
+    font-size: 1rem;
+    /* បន្ថយទំហំ font */
+    font-weight: 600;
+    border-radius: 8px;
+    /* បន្ថយ radius */
+    transition: all 5s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    height: 42px;
+    /* បន្ថែម height */
+}
+
+.login-btn:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+    /* បន្ថយ shadow */
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+.forgot-password {
+    color: #28a745;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 0.85rem;
+    /* បន្ថយទំហំ font */
+}
+
+.forgot-password:hover {
+    color: #218838;
+    text-decoration: underline;
+}
+
+.register-link {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 0.85rem;
+    /* បន្ថយទំហំ font */
+}
+
+.register-link:hover {
+    color: #28a745;
+}
+
+.login-features {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    /* បន្ថយ gap */
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    /* បន្ថយ gap */
+    color: #28a745;
+    font-size: 0.75rem;
+    /* បន្ថយទំហំ font */
+    padding: 8px 12px;
+    /* បន្ថយ padding */
+    border-radius: 18px;
+    /* បន្ថយ radius */
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    background-color: #e8f5e9;
+    color: #28a745;
+    transform: translateY(-1px);
+    /* បន្ថយ hover effect */
+}
+
+.feature-icon {
+    color: #28a745;
+    font-size: 1rem;
+    /* បន្ថយទំហំ icon */
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .login-container {
+        padding: 10px;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .login-card {
+        padding: 20px 15px;
+        /* បន្ថយ padding */
+    }
+
+    .login-features {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        /* បន្ថយ gap */
+    }
+
+    .feature-item {
+        width: 100%;
+        justify-content: center;
+        font-size: 0.7rem;
+        /* បន្ថយទំហំ font */
+    }
+}
+
+/* Animation for input focus */
+@keyframes inputFocus {
+    0% {
+        box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.1);
+    }
+
+    100% {
+        box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.1);
+    }
+
+    /* បន្ថយ shadow */
+}
+
+.input-group:focus-within {
+    animation: inputFocus 0.3s ease;
+}
+
+/* Loading button animation */
+.spinner-border-sm {
+    width: 0.9rem;
+    /* បន្ថយទំហំ spinner */
+    height: 0.9rem;
+}

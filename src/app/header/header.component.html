@@ -1,0 +1,114 @@
+
+<!-- Top Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+  <div class="container d-flex align-items-center">
+    <!-- Logo -->
+    <a href="#" class="d-flex align-items-center gap-2 text-decoration-none col-md-2">
+      <div class="d-flex align-items-center justify-content-center rounded-3 fw-bold text-white"
+        style="width:40px;height:40px;background:#ff5500;">K</div>
+      <span class="fw-semibold fs-5 text-dark d-none d-md-inline">Shopping</span>
+    </a>
+
+    <!-- Search -->
+    <div class="col-md-4 flex-grow-1 position-relative mx-3 search-input">
+      <input type="text" class="form-control" placeholder="ស្វែងរកផលិតផល">
+      <i class="bi bi-search position-absolute top-50 end-0 translate-middle-y me-3 text-secondary"></i>
+    </div>
+
+    <!-- Right Menu -->
+    <div class="d-flex align-items-center gap-3 col-md-6 justify-content-end">
+      <div class="dropdown">
+        <button class="btn btn-sm border-0 dropdown-toggle" data-bs-toggle="dropdown">
+          <i class="bi bi-person"></i> គណនី
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item" routerLink="/profile">ប្រវត្តិ</a></li>
+          <li><a class="dropdown-item" href="#">ការកំណត់</a></li>
+          <li><a class="dropdown-item" href="#">ការជាវ</a></li>
+          <li><a class="dropdown-item" (click)="logout()">ចេញ</a></li>
+        </ul>
+      </div>
+      <div class="dropdown">
+        <button class="btn btn-sm border-0 dropdown-toggle align-items-center d-flex gap-1" data-bs-toggle="dropdown">
+          <span class="fi fi-kh"></span> ភាសាខ្មែរ
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><span class="fi fi-kh"></span>
+              ភាសាខ្មែរ</a></li>
+          <li><a class="dropdown-item d-flex align-items-center gap-2" href="#"><span class="fi fi-us"></span>
+              English</a></li>
+        </ul>
+      </div>
+      <button class="btn btn-sm position-relative d-flex align-items-center gap-1" routerLink="/whishlist">
+        <i class="bi bi-heart"></i> ចំណូលចិត្ត
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+      </button>
+
+      <button class="btn btn-sm position-relative d-flex align-items-center gap-1" routerLink="/cart_item">
+        <i class="bi bi-cart"></i> កន្រក់
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+      </button>
+
+      <button class="btn btn-sm position-relative d-flex align-items-center gap-1">
+        <i class="bi bi-bell"></i> ការជូនដំណឹង
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">5</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Second Navbar -->
+<nav class="navbar navbar-expand-lg second-navbar shadow-sm">
+  <div class="container d-flex align-items-center">
+        <!-- Shop by Store -->
+    <div class="dropdown me-2 mb-2 mb-lg-0"> <button class="btn btn-md border-0 dropdown-toggle"
+        data-bs-toggle="dropdown"> ទិញតាមហាង </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">ហាងអេឡិចត្រូនិក</a></li>
+        <li><a class="dropdown-item" href="#">ហាងម៉ូដ</a></li>
+        <li><a class="dropdown-item" href="#">ផ្ទះ & សួន</a></li>
+        <li><a class="dropdown-item" href="#">សម្ផស្ស & សុខភាព</a></li>
+      </ul>
+    </div>
+    <!-- Product Categories -->
+    <div class="dropdown me-2 mb-2 mb-lg-0"> <button class="btn btn-md border-0 dropdown-toggle"
+        data-bs-toggle="dropdown"> ប្រភេទផលិតផល </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">កុំព្យូទ័រ & ល្បែង</a></li>
+        <li><a class="dropdown-item" href="#">ទូរសព្ទ & ថេប្លេត</a></li>
+        <li><a class="dropdown-item" href="#">ទូរទស្សន៍ & កម្សាន្ត</a></li>
+        <li><a class="dropdown-item" href="#">ម៉ាស៊ីនថត & ដ្រូន</a></li>
+      </ul>
+    </div>
+    <!-- Other Dropdown -->
+    <div class="dropdown me-2 mb-2 mb-lg-0"> <button class="btn btn-md border-0 dropdown-toggle"
+        data-bs-toggle="dropdown"> ផ្សេងៗ <i class="bi bi-three-dots"></i> </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" routerLink="/about">អំពីយើង</a></li>
+        <li><a class="dropdown-item" routerLink="/contact">ទំនាក់ទំនង</a></li>
+        <li><a class="dropdown-item" routerLink="/private_policy">គោលការណ៍ភាពឯកជន</a></li>
+        <li><a class="dropdown-item" routerLink="/condition">លក្ខខណ្ឌនៃការប្រើប្រាស់</a></li>
+        <li><a class="dropdown-item" href="#">ជំនួយ</a></li>
+        <li><a class="dropdown-item" href="#">ការកំណត់</a></li>
+      </ul>
+    </div>
+    <ul class="navbar-nav flex-row mb-2 mb-lg-0">
+      <li class="nav-item me-2"><a class="nav-link" routerLink="/home">ទំព័រដើម</a></li>
+      <li class="nav-item me-2"><a class="nav-link" routerLink="/product">ផលិតផល</a></li>
+      <li class="nav-item me-2"><a class="nav-link" routerLink="/discount">បញ្ចុះតម្លៃ</a></li>
+
+      <li class="nav-item me-2"><a class="nav-link" routerLink="/brand">ម៉ាកផលិតផល</a></li>
+            <li class="nav-item me-2"><a class="nav-link" routerLink="/about">អំពីយើង</a></li>
+      <li class="nav-item me-2"><a class="nav-link" routerLink="/contact">ទំនាក់ទំនង</a></li>
+    </ul>
+    <div class="ms-auto">
+      <a href="#" class="promo-box mb-2 mb-lg-0">
+        <i class="bi bi-gift fs-4 me-2"></i>
+        <div>
+          <div class="promo-title">10-100</div>
+          <small class="promo-subtitle">ចែករង្វាន់រៀងរាល់ប្រចាំសប្តាហ៍</small>
+        </div>
+      </a>
+    </div>
+  </div>
+</nav>

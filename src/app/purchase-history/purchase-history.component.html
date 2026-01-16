@@ -1,0 +1,183 @@
+<!-- Load Siemreap font -->
+<link href="https://fonts.googleapis.com/css2?family=Siemreap&display=swap" rel="stylesheet">
+
+<div class="container">
+  <div class="purchase-history-container"
+    style="margin-top: 160px; font-family: 'Siemreap', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;">
+    <div class="section-header">
+      <h2 class="section-title">ប្រវត្តិ​ការ​ទិញ</h2>
+    </div>
+
+    <div class="purchase-table">
+      <div class="table-header ">
+        <div class="table-cell">លេខ​កូដ​ការ​បញ្ជា</div>
+        <div class="table-cell">លេខ​កូដ​ការ​បញ្ជា</div>
+        <div class="table-cell">កាល​បរិច្ឆេទ</div>
+        <div class="table-cell">ផលិតផល</div>
+        <div class="table-cell">ចំនួន​ទឹក​ប្រាក់</div>
+        <div class="table-cell">ស្ថានភាព​ដឹក​ជញ្ជូន</div>
+        <div class="table-cell">ស្ថានភាព​ការ​បង់​ប្រាក់</div>
+        <div class="table-cell">ជម្រើស</div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">#ORD-2026-001</div>
+        <div class="table-cell">#ID-7890</div>
+        <div class="table-cell">១០ មករា ២០២៦</div>
+        <div class="table-cell">កាស​ឥត​ខ្សែ</div>
+        <div class="table-cell">$89.99</div>
+        <div class="table-cell"><span class="status-badge delivered">បាន​ដឹក​ជញ្ជូន</span></div>
+        <div class="table-cell"><span class="status-badge paid">បាន​បង់</span></div>
+        <div class="table-cell"><button class="view-btn">មើល</button></div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">#ORD-2026-002</div>
+        <div class="table-cell">#ID-7891</div>
+        <div class="table-cell">១២ មករា ២០២៦</div>
+        <div class="table-cell">នាឡិកា​ឆ្លាត</div>
+        <div class="table-cell">$199.99</div>
+        <div class="table-cell"><span class="status-badge shipped">កំពុង​ដឹក</span></div>
+        <div class="table-cell"><span class="status-badge paid">បាន​បង់</span></div>
+        <div class="table-cell"><button class="view-btn">មើល</button></div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">#ORD-2026-003</div>
+        <div class="table-cell">#ID-7892</div>
+        <div class="table-cell">១៥ មករា ២០២៦</div>
+        <div class="table-cell">ម៉ាស៊ីន​បញ្ចេញ​សំឡេង Bluetooth</div>
+        <div class="table-cell">$59.99</div>
+        <div class="table-cell"><span class="status-badge processing">កំពុង​ដំណើរការ</span></div>
+        <div class="table-cell"><span class="status-badge pending">កំពុង​រង់ចាំ</span></div>
+        <div class="table-cell"><button class="view-btn">មើល</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .purchase-history-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+  }
+
+  .section-header {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .section-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .purchase-table {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .table-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 600;
+    font-size: 14px;
+    color: #374151;
+    gap: 16px;
+  }
+
+  .table-cell {
+    flex: 1;
+    min-width: 120px;
+    text-align: left;
+    padding: 0 8px;
+  }
+
+  .table-row {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #f3f4f6;
+    gap: 16px;
+    transition: background-color 0.2s;
+  }
+
+  .table-row:hover {
+    background-color: #f9fafb;
+  }
+
+  .status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .delivered {
+    background-color: #dcfce7;
+    color: #16a34a;
+  }
+
+  .shipped {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+  }
+
+  .processing {
+    background-color: #fef3c7;
+    color: #d97706;
+  }
+
+  .paid {
+    background-color: #dcfce7;
+    color: #16a34a;
+  }
+
+  .pending {
+    background-color: #ffedd5;
+    color: #ea580c;
+  }
+
+  .view-btn {
+    background: none;
+    border: 1px solid #01e235;
+    color: #01e235;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+  }
+
+  .view-btn:hover {
+    background-color: #01e235;
+    color: white;
+  }
+
+  @media (max-width: 768px) {
+
+    .table-header,
+    .table-row {
+      padding: 12px 8px;
+      font-size: 13px;
+    }
+
+    .table-cell {
+      min-width: 100px;
+      padding: 0 4px;
+    }
+
+    .view-btn {
+      padding: 4px 8px;
+      font-size: 12px;
+    }
+  }
+</style>
